@@ -1,0 +1,7 @@
+User question: {user_input}
+
+Provide:
+1. Career guidance
+2. Learning roadmap
+3. Tools and skills required
+4. Interview tips
